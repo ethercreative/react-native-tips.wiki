@@ -2,3 +2,4 @@
 - [Smooth Animation](https://github.com/ethercreative/react-native-tips/wiki/Smooth-Animation)
 - [Rendering HTML](https://github.com/Thomas101/react-native-fence-html)
 - [Styling on iOS](https://github.com/ethercreative/react-native-tips/wiki/Styling-on-iOS)
+- [**Styling Cheat Sheet**](https://github.com/vhpoet/react-native-styling-cheat-sheet)
