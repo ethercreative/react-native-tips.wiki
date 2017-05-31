@@ -5,3 +5,4 @@
 - [**Styling Cheat Sheet**](https://github.com/vhpoet/react-native-styling-cheat-sheet)
 - [Android Build Numbers](https://github.com/ethercreative/react-native-tips/wiki/Android-Build-Numbers)
 - [Production Builds](https://github.com/ethercreative/react-native-tips/wiki/Production-Builds)
+- [**SVG**](https://github.com/react-native-community/react-native-svg)
