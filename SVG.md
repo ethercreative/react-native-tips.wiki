@@ -1,1 +1,0 @@
-[See **https://github.com/react-native-community/react-native-svg**](https://github.com/react-native-community/react-native-svg)
