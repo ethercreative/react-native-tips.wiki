@@ -6,3 +6,4 @@
 - [Android Build Numbers](https://github.com/ethercreative/react-native-tips/wiki/Android-Build-Numbers)
 - [Production Builds](https://github.com/ethercreative/react-native-tips/wiki/Production-Builds)
 - [**SVG**](https://github.com/react-native-community/react-native-svg)
+- [**Location Search**](https://github.com/tolu360/react-native-google-places)
