@@ -7,3 +7,4 @@
 - [Production Builds](https://github.com/ethercreative/react-native-tips/wiki/Production-Builds)
 - [**SVG**](https://github.com/react-native-community/react-native-svg)
 - [**Location Search**](https://github.com/tolu360/react-native-google-places)
+- [Network requests in Chrome DevTools](https://github.com/ethercreative/react-native-tips/wiki/Network-requests-in-Chrome-DevTools)
