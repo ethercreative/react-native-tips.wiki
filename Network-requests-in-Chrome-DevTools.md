@@ -9,3 +9,5 @@ if (__DEV__) {
 ```
 
 This will cause your app to use the original `XMLHttpRequest`, instead of the native polyfill. This one line will also work for `fetch` requests (the `fetch` function appears to be polyfilled by `XMLHttpRequest`).
+
+You can exclude the `FormData` line if you're not using `FormData` anywhere.
