@@ -24,4 +24,4 @@ Then run `react-native start --port 8080`. Build from Xcode to your IOS device. 
 ## Notes
 - Make sure you're running everything on the same Wifi network
 - Shake devices to open dev menu and enable hot/live reloading
-- Debug JS Remotely is shit so only use it when you reallly need to console.log something.
+- ~~Debug JS Remotely is shit so only use it when you reallly need to console.log something.~~ It's better now so you can probably always have it enabled.
