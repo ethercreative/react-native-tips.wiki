@@ -1,7 +1,7 @@
 ## Android
 With the device connected and in development mode (Google it), [port-forward :8081 on your Android device](https://facebook.github.io/react-native/docs/running-on-device.html#method-1-using-adb-reverse-recommended).
 
-Then run `react-native run-andoid`. Done.
+Then run `react-native run-android`. Done.
 
 ## IOS
 Open `AppDelegate.m` in Xcode.
